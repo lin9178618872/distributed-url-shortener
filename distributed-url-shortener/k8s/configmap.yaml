@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: url-shortener-config
+  namespace: url-shortener
+data:
+  URL_SHORTENER_ENVIRONMENT: kubernetes
+  URL_SHORTENER_BASE_URL: http://url-shortener-api
+  URL_SHORTENER_DATABASE_DIR: /app/data
+  URL_SHORTENER_SHARD_COUNT: "4"
+  URL_SHORTENER_REDIS_URL: redis://redis:6379/0
+  URL_SHORTENER_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+  URL_SHORTENER_CLICKHOUSE_URL: http://clickhouse:8123
+
